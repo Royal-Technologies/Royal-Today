@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261130",
-  "date": "2026-11-30",
+  "cardId": "RT-20261201",
+  "date": "2026-12-01",
   "gregorian": {
-    "day": 30,
-    "month": 11,
+    "day": 1,
+    "month": 12,
     "year": 2026,
-    "dayOfWeek": 1,
-    "dayName": "সোমবার",
-    "monthName": "নভেম্বর",
-    "formattedText": "৩০ নভেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ সোমবার"
+    "dayOfWeek": 2,
+    "dayName": "মঙ্গলবার",
+    "monthName": "ডিসেম্বর",
+    "formattedText": "০১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ মঙ্গলবার"
   },
   "bangla": {
-    "day": 15,
-    "dayBn": "১৫",
+    "day": 16,
+    "dayBn": "১৬",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "১৫ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "১৬ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 19,
-    "dayBn": "১৯",
+    "day": 20,
+    "dayBn": "২০",
     "month": "জমাদিউস সানি",
     "monthIndex": 6,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১৯ জমাদিউস সানি ১৪৪৮ হিজরী"
+    "formattedText": "২০ জমাদিউস সানি ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 23,
-      "timeFormattedBn": "৬:২৩"
+      "mins": 24,
+      "timeFormattedBn": "৬:২৪"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 11,
       "timeFormattedBn": "৫:১১"
     },
-    "sunriseBn": "৬:২৩",
+    "sunriseBn": "৬:২৪",
     "sunsetBn": "৫:১১",
-    "formattedLine": "সূর্যোদয়-৬:২৩ ও সূর্যাস্ত-৫:১১(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:২৪ ও সূর্যাস্ত-৫:১১(ঢাকা)"
   },
-  "theme": "warm-parchment",
-  "themeName": "মদিনা পাণ্ডুলিপি (Illuminated Parchment)",
-  "layout": "scenic-desert-stars",
-  "layoutName": "১৪. তারকাময় মরুভূমি (Desert Dunes & Stars)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ সোমবার\n১৯ জমাদিউস সানি ১৪৪৮ হিজরী\n১৫ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n৩০ নভেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৩ ও সূর্যাস্ত-৫:১১(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "royal-maroon",
+  "themeName": "দামেস্ক মেরুন (Damascus Crimson)",
+  "layout": "scenic-golden-clouds",
+  "layoutName": "১৫. সোনালী সূর্যাস্ত মেঘমালা (Golden Sunset Clouds)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n২০ জমাদিউস সানি ১৪৪৮ হিজরী\n১৬ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৪ ও সূর্যাস্ত-৫:১১(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261130.png",
-  "generatedAt": "2026-11-29T23:47:43.895Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261201.png",
+  "generatedAt": "2026-12-01T08:24:56.919Z"
 }
