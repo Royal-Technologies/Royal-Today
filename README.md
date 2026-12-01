@@ -1,183 +1,160 @@
+<div align="center">
+
 # 🌅 Royal Today — আজকের দিন, আজকের তথ্য
 
-### বাংলা, ইংরেজি ও হিজরি ত্রয়ী ক্যালেন্ডার এবং সূর্যোদয়-সূর্যাস্তের স্বয়ংক্রিয় সোশ্যাল প্ল্যাটফর্ম।
-**কারিগরি সহায়তায়:** [Royal Technologies](https://www.royaltechbd.com/)
+**বাংলা (বঙ্গাব্দ), ইংরেজি (খ্রীষ্টাব্দ) ও হিজরি (আরবি) ত্রয়ী ক্যালেন্ডার এবং সূর্যোদয়-সূর্যাস্তের স্বয়ংক্রিয় ১০৮০×১০৮০ সোশ্যাল মিডিয়া পোস্ট ও ওয়েব প্ল্যাটফর্ম।**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Canvas](https://img.shields.io/badge/Renderer-1080%C3%971080%20PNG-E34F26)](https://github.com/Brooooooklyn/canvas)
-[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Website](https://img.shields.io/badge/Website-royaltechbd.com-D4AF37)](https://www.royaltechbd.com/)
+[![Live Website](https://img.shields.io/badge/🌐_লাইভ_ওয়েবসাইট-GitHub_Pages-065f46?style=for-the-badge)](https://royal-technologies.github.io/Royal-Today/)
+[![Royal Technologies](https://img.shields.io/badge/🏢_কারিগরি_সহায়তা-Royal_Technologies-D4AF37?style=for-the-badge)](https://www.royaltechbd.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-047857?style=for-the-badge)](LICENSE)
+
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Renderer](https://img.shields.io/badge/Renderer-1080×1080_PNG-E34F26?style=flat-square)](templates/royal-today-card.js)
+[![Styles](https://img.shields.io/badge/Card_Designs-200_Styles_(20×10)-B45309?style=flat-square)](templates/royal-today-card.js)
+[![GitHub Actions](https://img.shields.io/badge/Automation-Daily_12:05_AM_BST-2088FF?style=flat-square&logo=github-actions&logoColor=white)](.github/workflows/daily-today.yml)
+
+<br />
+
+<a href="cards/today.png">
+  <img src="cards/today.png" alt="Royal Today — আজকের দিন, আজকের তথ্য কার্ড" width="440" />
+</a>
+
+*চিত্র: প্রতিদিন স্বয়ংক্রিয়ভাবে প্রকাশিত আজকের ১০৮০×১০৮০ সোশ্যাল কার্ড (`cards/today.png`)*
+
+</div>
 
 ---
 
 ## 🌟 প্রজেক্টের পরিচিতি (Overview)
 
-**Royal Today (রয়েল টুডে)** হলো একটি স্বয়ংক্রিয় সোশ্যাল পোস্ট ও ক্যালেন্ডার প্ল্যাটফর্ম। এটি প্রতিদিন সকালের শুরুতে বাংলা (বঙ্গাব্দ), হিজরি (আরবি) ও ইংরেজি (খ্রীষ্টাব্দ) তারিখ, সূর্যোদয় ও সূর্যাস্তের নিখুঁত সময় এবং ঋতুর তথ্য নিয়ে চমৎকার **১০৮০×১০৮০ পিক্সেল** সোশ্যাল মিডিয়া পোস্ট কার্ড ও ফেসবুক/হোয়াটসঅ্যাপ ক্যাপশন তৈরি করে।
+**Royal Today (রয়েল টুডে)** হলো একটি স্বয়ংক্রিয় সোশ্যাল পোস্ট ও ত্রয়ী ক্যালেন্ডার প্ল্যাটফর্ম। এটি প্রতিদিন বাংলাদেশ সময় রাত **১২:০৫ টায়** বাংলা (বঙ্গাব্দ), হিজরি (আরবি) ও ইংরেজি (খ্রীষ্টাব্দ) তারিখ, সূর্যোদয়-সূর্যাস্তের নির্ভুল সময় এবং ঋতুর তথ্যসহ চমৎকার **১০৮০×১০৮০ পিক্সেল** সোশ্যাল মিডিয়া পোস্ট কার্ড ও প্রস্তুত ক্যাপশন (`cards/today.json`) তৈরি করে।
 
-* 🏷️ **ব্র্যান্ড ও অফিসিয়াল ওয়েবসাইট:** [Royal Technologies](https://www.royaltechbd.com/)
-* 🌟 **স্লোগান / ট্যাগলাইন:** *আজকের দিন, আজকের তথ্য — এক নজরে প্রতিদিন*
-
----
-
-## ✨ মূল সুবিধাসমূহ (Key Features)
-
-* 📅 **ত্রয়ী ক্যালেন্ডার সমন্বয় (Three Calendars at a Glance):**
-  - **হিজরী ক্যালেন্ডার:** ইসলামিক ফাউন্ডেশন বাংলাদেশ ও চান্দ্র মাসের সাথে নিখুঁত সংগতি (যেমন: ২৪ জমাদিউল আউয়াল ১৪৪৮ হিজরী)।
-  - **বঙ্গাব্দ ক্যালেন্ডার:** বাংলা একাডেমি সংশোধিত স্ট্যান্ডার্ড (যেমন: ২০ এ কার্তিক ১৪৩৩ বঙ্গাব্দ)।
-  - **খ্রীষ্টাব্দ ক্যালেন্ডার:** ইংরেজি তারিখ ও বারের নাম (যেমন: আজ বৃহস্পতিবার, ০৫ নভেম্বর ২০২৬ খ্রীষ্টাব্দ)।
-* ☀️ **সূর্য ও জ্যোতির্বৈজ্ঞানিক সময়সূচি (Sun & Astro Engine):**
-  - ঢাকার অক্ষাংশ (23.8103° N) ও দ্রাঘিমাংশ (90.4125° E) ভিত্তিক নোয়া (NOAA) ফর্মুলা দিয়ে প্রতিদিনের নির্ভুল সূর্যোদয় ও সূর্যাস্ত গণনা।
-  - বর্তমান ঋতুর সঠিক উপস্থাপন (যেমন: *এখন হেমন্তকাল*)।
-  - জেলা ভিত্তিক সময় দেখার সুযোগ (ঢাকা সহ বাংলাদেশের ৬৪ জেলা)।
-* 🕌 **দোয়াময় ইসলামিক ও প্রভাতী শুভেচ্ছা বার্তা:**
-  - আসসালামুআলাইকুম • শুভ সকাল
-  - সময়মত নামাজ পড়ুন
-  - সর্বদা আল্লাহকে স্মরণ করুন
-  - আনন্দময় কাটুক আপনার সারাদিন।
-* 🎨 **১০টি প্রিমিয়াম রয়েল কালার থিম (Royal Noor Palettes):**
-  - **Royal Emerald:** পান্না সবুজ ও স্বর্ণালী ফ্রেম
-  - **Midnight Navy:** গভীর নীলকান্ত ও উজ্জ্বল রৌপ্য/সোনার আভা
-  - **Imperial Onyx:** কাবার গিলাফ ও উজ্জ্বল স্বর্ণালী নকশা
-  - **Warm Parchment:** মদিনা পাণ্ডুলিপির ভিন্টেজ আর্ট (লাইট থিম)
-  - **Royal Maroon:** দামেস্ক মেরুন ও এন্টিক গোল্ড
-  - **Ottoman Turquoise:** ব্লু মস্ক ও তোপকাপি প্রাসাদের রাজকীয় ফিরোজা টাইলস
-  - **Desert Amber:** আরব্য মরুভূমি সূর্যাস্ত, জাফরান ও অ্যাম্বার
-  - **Amethyst Violet:** আত্মিক প্রশান্তিময় রাজকীয় বেগুনি
-  - **Andalusian Olive:** কর্ডোবা মেহরাবের আন্দালুসীয় জলপাই সবুজ
-  - **Classic Pearl Ivory:** শুভ্র মুক্তা আইভরি পেপার ও চারকোল সোনা (মডার্ন লাইট থিম)
-* 🖼️ **২০টি ডিজাইন ফ্রেম ও সিনিক ক্যানভাস লেআউট (20 Layout Architectures):**
-  - **১০টি আর্কিটেকচারাল ভেক্টর ফ্রেম:** মেহরাব আর্চ, রাজকীয় মিনিমালিজম, ইসলামিক রজেট ও মান্ডালা, মদিনা পাণ্ডুলিপি, অটোমান ইজনিক টাইলস, রাজকীয় স্তম্ভ ও তোরণ, হিলাল ও গ্যালাক্সি, আন্দালুসীয় আলহামব্রা, আটকোণা মেডেলিয়ন, কাবার গিলাফ স্বর্ণসূত্র ফিতা।
-  - **১০টি সিনিক ও ইমেজ আর্ট ব্যাকগ্রাউন্ড:** গোধূলি বেলার পাহাড়, ভিন্টেজ কাবা পাণ্ডুলিপি, কাঠের রেহাল ও কোরআন, তারকাময় মরুভূমি, সোনালী সূর্যাস্ত মেঘমালা, গোধূলি মসজিদ গম্বুজ, মদিনার শ্যামলিম প্রাঙ্গণ, শুভ্র আইভরি ও সোনা, রক্তিম দামেস্ক দিগন্ত, কাবার কালো রেশম।
-  - **১০ থিম × ২০ লেআউট = মোট ২০০টি ইউনিক ডিজাইনের রাজকীয় ভ্যারিয়েশন!**
-* 🏷️ **ফুটার ব্র্যান্ডিং (Footer Branding):**
-  - কার্ডের ফুটারে আভিজাত্যের সাথে **Royal Technologies** ও **https://www.royaltechbd.com/** খোদাই করা।
-* 📤 **সোশ্যাল শেয়ার ও ক্লিপবোর্ড কপি:**
-  - মোবাইলে ও অ্যাপসে সরাসরি কার্ড ইমেজ শেয়ারিং (Web Share API)।
-  - ডেস্কটপে এক ক্লিকে ক্লিপবোর্ডে ইমেজ কপি (ফেসবুক/হোয়াটসঅ্যাপে সরাসরি `Ctrl+V` পেস্টের জন্য)।
-  - এক ক্লিকে সম্পূর্ণ রেডিমেড ক্যাপশন কপি।
-* 🤖 **স্বয়ংক্রিয় ক্লাউড অটোমেশন (রাত ১২:০৫ টায়):**
-  - প্রতিদিন বাংলাদেশ সময় রাত ১২:০৫ টায় গিটহাব অ্যাকশনের মাধ্যমে সম্পূর্ণ স্বয়ংক্রিয়ভাবে ক্লাউডে কার্ড রেন্ডার হয়ে রিপোজিটরি ও পেজে আপডেট হয়ে যায়।
+| বৈশিষ্ট্য | বিবরণ |
+|:---|:---|
+| 📅 **ত্রয়ী ক্যালেন্ডার সমন্বয়** | হিজরি (চাঁদ দেখা সমন্বয় `±১ দিন` অপশনসহ), বাংলা একাডেমি সংশোধিত বঙ্গাব্দ এবং খ্রীষ্টাব্দ তারিখ ও বার |
+| ☀️ **সূর্য ও জ্যোতির্বৈজ্ঞানিক ইঞ্জিন** | NOAA সোলার অ্যালগরিদমের মাধ্যমে ঢাকা (`23.8103° N, 90.4125° E`) সহ বাংলাদেশের **২২টি জেলার** নির্ভুল সূর্যোদয় ও সূর্যাস্ত |
+| 🍂 **ঋতু ও প্রভাতী দোয়া** | ঋতুর সঠিক তথ্য এবং পরিচ্ছন্ন প্রভাতী ইসলামিক শুভেচ্ছা ও নামাজের তাগিদ |
+| 📤 **তাৎক্ষণিক শেয়ার ও কপি** | ব্রাউজারে লাইভ কাস্টমাইজার, এক ক্লিকে PNG ডাউনলোড, ক্লিপবোর্ড ইমেজ কপি (`Ctrl+V`), ওয়েব শেয়ার ও রেডি ক্যাপশন কপি |
+| 🤖 **সম্পূর্ণ অটোমেশন** | পিসি চালু না রেখেই GitHub Actions-এ প্রতিদিন স্বয়ংক্রিয় কার্ড জেনারেশন ও আর্কাইভিং (`RT-YYYYMMDD.png`) |
 
 ---
 
-## ⏰ রাত ১২:০৫ টায় অটোমেশন সিস্টেম (Automation System)
+## 🎨 রয়েল কার্ড আর্কিটেকচার (১০ থিম × ২০ লেআউট = ২০০ স্টাইল)
 
-প্রতিদিন নতুন দিন শুরু হওয়ার সাথে সাথেই সোশ্যাল মিডিয়ায় পোস্ট প্রস্তুত রাখার জন্য **রাত ১২:০৫ টায়** কার্ড জেনারেট হওয়ার দুটি পূর্ণাঙ্গ অটোমেশন অপশন রাখা হয়েছে:
+প্রতিটি কার্ড **১০৮০×১০৮০ পিক্সেল** রেজোলিউশনে অফলাইন সংরক্ষিত **Hind Siliguri** ও **Amiri** ফন্ট এবং খাঁটি ভেক্টর ইসলামী জ্যামিতির মাধ্যমে রেন্ডার হয়:
 
-### অপশন ১: গিটহাব অ্যাকশনস ক্লাউড অটোমেশন (GitHub Actions Cloud Automation)
-> **আপনার পিসি চালু রাখার কোনো প্রয়োজন নেই!** সম্পূর্ণ কাজ গিটহাব ক্লাউড সার্ভারে স্বয়ংক্রিয়ভাবে হবে।
+* 🛡️ **ডাইনামিক কনট্রাস্ট ইঞ্জিন:** গাঢ় ও হালকা—উভয় ধরনের ব্যাকগ্রাউন্ডের ক্ষেত্রেই টেক্সট স্বয়ংক্রিয়ভাবে হাই-কনট্রাস্টে রূপান্তরিত হয়।
+* 🔤 **জিরো গ্লিফ ত্রুটি:** লিনাক্স, উইন্ডোজ বা মোবাইল—সর্বত্র ভাঙা বর্ণ বা বক্স (`□`) ছাড়াই পরিচ্ছন্ন রেন্ডারিং।
+* 🏷️ **পরিচ্ছন্ন ফুটার বিন্যাস:** কার্ডের নিচে ভারসাম্যপূর্ণ ফুটারে `Royal Today` • `আজকের দিন, আজকের তথ্য` • `www.royaltechbd.com`।
 
-* **শিডিউল ফাইল:** `.github/workflows/daily-today.yml`
-* **ট্রিগার টাইম:** প্রতিদিন বাংলাদেশ সময় **রাত ১২:০৫ টা** (`cron: '5 18 * * *'` অর্থাৎ ১৮:০৫ ইউটিসি)।
-* **কীভাবে কাজ করে?**
-  1. প্রতিদিন রাত ১২:০৫ টায় গিটহাব ক্লাউড রানারে স্ক্রিপ্ট স্বয়ংক্রিয়ভাবে চালু হয়।
-  2. নোড জেএস ও ক্যানভাস লাইব্রেরি দিয়ে আজকের ১০৮০×১০৮০ ইমেজ (`cards/today.png`) ও ক্যাপশন (`cards/today.json`) তৈরি করে।
-  3. তৈরি হওয়া নতুন ফাইলগুলো স্বয়ংক্রিয়ভাবে গিটহাবে কমিট ও পুশ করে দেয়।
-  4. গিটহাব পেজে হোস্ট করা লাইভ ওয়েবসাইট সাথে সাথে আপডেট হয়ে যায়।
-* **ম্যানুয়ালি রান করতে চাইলে:**
-  - গিটহাব রিপোজিটরির **Actions** ট্যাবে যান।
-  - বামপাশ থেকে **"Royal Today - Daily Card Generator"** সিলেক্ট করুন।
-  - **Run workflow** বাটনে ক্লিক করুন।
+<details>
+<summary>🖼️ <b>১০টি রয়েল কালার থিম ও ২০টি ডিজাইন লেআউটের পূর্ণ তালিকা দেখতে ক্লিক করুন</b></summary>
 
-### অপশন ২: লোকাল উইন্ডোজ টাস্ক শিডিউলার (Windows Task Scheduler)
-> আপনার নিজস্ব কম্পিউটার বা লোকাল সার্ভারে প্রতিদিন রাত ১২:০৫ টায় ব্যাকগ্রাউন্ডে কার্ড তৈরি করার জন্য:
+<br />
 
-1. **উইন্ডোজ শিডিউলার রেজিস্টার করতে:**
-   PowerShell (Run as Administrator) ওপেন করে নিচের কমান্ডটি চালান:
-   ```powershell
-   cd "D:\laragon\www\Github\Royal Today"
-   powershell -ExecutionPolicy Bypass -File scripts\setup-scheduler.ps1
-   ```
-   এটি উইন্ডোজে `RoyalToday_DailyGenerator` নামে একটি শিডিউল টাস্ক তৈরি করবে যা **প্রতিদিন রাত ১২:০৫ টায়** স্বয়ংক্রিয়ভাবে রান হবে।
+| স্থাপত্য ফ্রেম (১–১০) | সিনিক ও ক্যানভাস ব্যাকগ্রাউন্ড (১১–২০) | ১০টি রয়েল কালার থিম |
+|:---|:---|:---|
+| `mihrab-arch` (মেহরাব আর্চ) | `scenic-mountain-twilight` (গোধূলি বেলার পাহাড়) | `royal-emerald` (পান্না সবুজ) |
+| `royal-minimal` (রাজকীয় মিনিমালিজম) | `scenic-kaaba-parchment` (ভিন্টেজ কাবা পাণ্ডুলিপি) | `midnight-navy` (গভীর নীলকান্ত) |
+| `geometric-mandala` (ইসলামিক রজেট ও মান্ডালা) | `scenic-rehal-quran` (কাঠের রেহাল ও কোরআন) | `imperial-black` (কাবার গিলাফ ও সোনা) |
+| `illuminated-manuscript` (মদিনা পাণ্ডুলিপি ফ্রেম) | `scenic-desert-stars` (তারকাময় মরুভূমি) | `warm-parchment` (মদিনা পাণ্ডুলিপি) |
+| `iznik-tiles` (অটোমান ইজনিক টাইলস) | `scenic-golden-clouds` (সোনালী সূর্যাস্ত মেঘমালা) | `royal-maroon` (দামেস্ক মেরুন) |
+| `architectural-pillars` (রাজকীয় স্তম্ভ ও তোরণ) | `scenic-mosque-dusk` (গোধূলি মসজিদ গম্বুজ) | `ottoman-turquoise` (অটোমান ফিরোজা) |
+| `celestial-crescent` (হিলাল ও গ্যালাক্সি) | `scenic-medina-sanctuary` (মদিনার শ্যামলিম প্রাঙ্গণ) | `desert-amber` (মরু জাফরান ও অ্যাম্বার) |
+| `alhambra-palace` (আন্দালুসীয় আলহামব্রা) | `scenic-alabaster-gold` (শুভ্র আইভরি ও সোনা) | `amethyst-violet` (রাজকীয় বেগুনি) |
+| `octagram-medallion` (আটকোণা মেডেলিয়ন) | `scenic-crimson-horizon` (রক্তিম দামেস্ক দিগন্ত) | `andalusian-olive` (আন্দালুসীয় অলিভ) |
+| `kiswah-gold-ribbon` (কাবার গিলাফ ফিতা) | `scenic-kiswah-night` (কাবার কালো রেশম) | `classic-ivory` (শুভ্র মুক্তা আইভরি) |
 
-2. **ম্যানুয়ালি টেস্ট করতে:**
-   ```powershell
-   powershell -File scripts\trigger-today.ps1
-   ```
-
-3. **শিডিউলার রিমুভ / ডিলিট করতে:**
-   ```powershell
-   Unregister-ScheduledTask -TaskName "RoyalToday_DailyGenerator" -Confirm:$false
-   ```
-
-### অপশন ৩: গিটহাব ৬০-দিনের ল্যাপস প্রিভেনশন (Keepalive Engine)
-* **শিডিউল ফাইল:** `.github/workflows/keepalive.yml`
-* গিটহাবের নিয়ম অনুযায়ী কোনো রিপোজিটরিতে ৬০ দিন কোনো পুশ না হলে শিডিউলড অ্যাকশন বন্ধ হয়ে যায়। রয়েল টুডে-তে স্বয়ংক্রিয় কিপ-অ্যালাইভ ইঞ্জিন রয়েছে যা প্রতি সপ্তাহে চেক করে টাইমার রিসেট করে রাখে, ফলে ৩৬৫ দিনই অটোমেশন নিরবচ্ছিন্ন থাকে।
+</details>
 
 ---
 
-## 📁 প্রজেক্ট স্ট্রাকচার (Project Structure)
+## ⏰ রাত ১২:০৫ টায় অটোমেশন ও লাইভ ফিড
 
-```
+* 🖼️ **আজকের ইমেজ (Raw PNG):** [`cards/today.png`](https://raw.githubusercontent.com/Royal-Technologies/Royal-Today/main/cards/today.png)
+* 📋 **আজকের ক্যাপশন ও ডেটা (Raw JSON):** [`cards/today.json`](https://raw.githubusercontent.com/Royal-Technologies/Royal-Today/main/cards/today.json)
+
+| অটোমেশন মাধ্যম | বাংলাদেশ সময় (BST) | আন্তর্জাতিক / কনফিগ | ফাইল |
+|:---|:---|:---|:---|
+| **GitHub Actions ক্লাউড রানার** | প্রতিদিন রাত **১২:০৫ AM** | `cron: '5 18 * * *'` (`18:05 UTC`) | [`.github/workflows/daily-today.yml`](.github/workflows/daily-today.yml) |
+| **Windows Task Scheduler** | প্রতিদিন রাত **১২:০৫ AM** | `12:05AM` ডেইলি ট্রিগার | [`scripts/setup-scheduler.ps1`](scripts/setup-scheduler.ps1) |
+| **৬০-দিন নিষ্ক্রিয়তা প্রতিরোধক** | প্রতি রোববার | `cron: '0 0 * * 0'` (`00:00 UTC`) | [`.github/workflows/keepalive.yml`](.github/workflows/keepalive.yml) |
+
+### ম্যানুয়ালি ওয়েব বা লোকাল শিডিউলার চালানো
+* **গিটহাব থেকে ম্যানুয়াল রান:** রিপোজিটরির **Actions** ট্যাব ➔ **"Royal Today - Daily Card Generator"** ➔ **Run workflow**।
+* **উইন্ডোজ শিডিউলার রেজিস্টার (প্রজেক্টের মূল ফোল্ডার থেকে PowerShell as Administrator):**
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File scripts\setup-scheduler.ps1
+  ```
+* **লোকাল শিডিউলার দ্রুত টেস্ট ও আনরেজিস্টার:**
+  ```powershell
+  powershell -File scripts\trigger-today.ps1
+  Unregister-ScheduledTask -TaskName "RoyalToday_DailyGenerator" -Confirm:$false
+  ```
+
+---
+
+## 📁 প্রজেক্ট স্ট্রাকচার
+
+```text
 Royal Today/
-├── index.html                  # সাধারণ দর্শকদের জন্য রেসপনসিভ লাইভ ভিউয়ার পেজ
-├── package.json                # কনফিগারেশন ও স্ক্রিপ্টসমূহ
-├── .gitignore                  # গিট ইগনোর
-├── LICENSE                     # MIT লাইসেন্স
+├── index.html                    # রেসপনসিভ লাইভ কার্ড প্রিভিউ ও কাস্টমাইজার ওয়েব অ্যাপ
+├── package.json                  # প্রজেক্ট কনফিগারেশন ও npm স্ক্রিপ্ট
+├── LICENSE                       # MIT লাইসেন্স
 ├── assets/
-│   ├── css/style.css           # আধুনিক রেসপনসিভ গ্লাস-মরফিজম স্টাইল
+│   ├── favicon.svg               # ব্র্যান্ড আইকন
+│   ├── css/style.css             # ডার্ক/লাইট মোড গ্লাস-মরফিজম স্টাইল
 │   ├── js/
-│   │   ├── calendar-calc.js    # পিওর বাংলা, হিজরি ও জ্যোতির্বৈজ্ঞানিক ক্যালকুলেটর
-│   │   └── app.js              # ফ্রন্টএন্ড ইন্টারেকশন ও লাইভ ক্যানভাস রেন্ডারিং
-│   └── fonts/                  # অফলাইন ফন্টসমূহ (Hind Siliguri, Amiri)
+│   │   ├── calendar-calc.js      # বাংলা, হিজরি, খ্রীষ্টাব্দ ও NOAA সূর্য সময়সূচি ইঞ্জিন
+│   │   └── app.js                # ইন্টারেক্টিভ কন্ট্রোল ও লাইভ ক্যানভাস রেন্ডারিং
+│   └── fonts/                    # অফলাইন ফন্টসমূহ (Hind Siliguri, Amiri)
 ├── templates/
-│   └── royal-today-card.js     # ১০৮০×১০৮০ রয়েল ক্যানভাস ইঞ্জিন (৫টি থিম)
+│   └── royal-today-card.js       # ১০৮০×১০৮০ ক্যানভাস ইঞ্জিন (১০ থিম × ২০ লেআউট)
 ├── scripts/
-│   ├── generate-today.js       # আজকের কার্ড ও মেটাডাটা রেন্ডারিং ইঞ্জিন
-│   ├── setup-scheduler.ps1     # Windows টাস্ক শিডিউলার সেটআপ (রাত ১২:০৫ টা)
-│   └── trigger-today.ps1       # লোকাল শিডিউলার দ্রুত রান করার স্ক্রিপ্ট
+│   ├── generate-today.js         # দৈনিক কার্ড ও JSON ক্যাপশন জেনারেটর
+│   ├── setup-scheduler.ps1       # Windows Task Scheduler সেটআপ (রাত ১২:০৫ AM)
+│   └── trigger-today.ps1         # লোকাল ম্যানুয়াল ট্রিগার স্ক্রিপ্ট
 ├── cards/
-│   ├── today.png               # আজকের জেনারেটেড পোস্ট ইমেজ (১০৮০×১০৮০)
-│   ├── today.json              # ক্যাপশন ও মেটাডাটা
-│   └── RT-YYYYMMDD.png         # প্রতিদিনের সংরক্ষিত আর্কাইভ
+│   ├── today.png                 # আজকের পোস্ট-রেডি কার্ড (১০৮০×১০৮০ PNG)
+│   ├── today.json                # ক্যাপশন, তারিখ ও সূর্য সময়সূচির মেটাডাটা
+│   └── RT-YYYYMMDD.png           # তারিখ অনুযায়ী সংরক্ষিত আর্কাইভ কার্ড
 └── .github/workflows/
-    ├── daily-today.yml         # প্রতিদিন রাত ১২:০৫ টায় স্বয়ংক্রিয় ক্লাউড রানার
-    └── keepalive.yml           # গিটহাবের ৬০ দিন নিষ্ক্রিয়তা প্রতিরোধক
+    ├── daily-today.yml           # প্রতিদিন রাত ১২:০৫ টায় স্বয়ংক্রিয় ক্লাউড রানার
+    └── keepalive.yml             # ৬০ দিন নিষ্ক্রিয়তা প্রতিরোধক ওয়ার্কফ্লো
 ```
 
 ---
 
-## 🚀 কমান্ড ও ব্যবহারবিধি (Commands)
+## 🚀 লোকাল ব্যবহার ও কমান্ডসমূহ
 
-### ১. আজকের কার্ড ও ক্যাপশন জেনারেট করা:
 ```bash
+# ১. ডিপেন্ডেন্সি ইনস্টল
+npm install
+
+# ২. আজকের কার্ড ও ক্যাপশন জেনারেট করা
 npm run generate
+
+# ৩. নির্দিষ্ট থিম ও লেআউটে জেনারেট করা
+node scripts/generate-today.js --theme=royal-emerald --layout=mihrab-arch
+
+# ৪. নির্দিষ্ট তারিখ, জেলা ও হিজরি চাঁদ সমন্বয়সহ রান করা
+node scripts/generate-today.js --date=2026-12-01 --district=chittagong --hijri-offset=0
 ```
 
-### ২. নির্দিষ্ট থিম দিয়ে জেনারেট করা:
-```bash
-node scripts/generate-today.js --theme=sunrise-gold
-# অথবা: royal-emerald, midnight-navy, crimson-dusk, warm-parchment
-```
+* **ওয়েব ভিউয়ার:** সরাসরি [GitHub Pages](https://royal-technologies.github.io/Royal-Today/) ভিজিট করুন অথবা প্রজেক্টের `index.html` ফাইলটি যেকোনো ব্রাউজারে ওপেন করুন।
 
-### ৩. নির্দিষ্ট জেলা বা তারিখ দিয়ে রান করা:
-```bash
-node scripts/generate-today.js --date=2026-11-05 --district=chittagong
-```
-
-### ৪. লোকাল ব্রাউজারে ভিউয়ার দেখা:
-লারাগন ব্রাউজারে সরাসরি ওপেন করুন:
-```
-http://localhost/Github/Royal%20Today/
-```
-অথবা সরাসরি `index.html` ফাইলটি যেকোনো ব্রাউজারে ডাবল ক্লিক করে ওপেন করুন।
-
----
-
-## 📜 প্রস্তুত ক্যাপশন নমুনা
-
-`cards/today.json` ফাইলে স্বয়ংক্রিয়ভাবে তৈরি হওয়া ক্যাপশন:
+<details>
+<summary>📜 <b>প্রস্তুত ক্যাপশন নমুনা (`cards/today.json`) দেখতে ক্লিক করুন</b></summary>
 
 ```text
 আসসালামুআলাইকুম
 শুভ সকাল
 
-আজ বৃহস্পতিবার
-২৪ জমাদিউল আউয়াল ১৪৪৮ হিজরী
-২০ এ কার্তিক ১৪৩৩ বঙ্গাব্দ
-০৫ নভেম্বর ২০২৬ খ্রীষ্টাব্দ
-সূর্যোদয়-৬:০৬ ও সূর্যাস্ত-৫:১৮(ঢাকা)
+আজ মঙ্গলবার
+২০ জমাদিউস সানি ১৪৪৮ হিজরী
+১৬ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ
+০১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ
+সূর্যোদয়-৬:২৪ ও সূর্যাস্ত-৫:১১(ঢাকা)
 এখন হেমন্তকাল
 
 সময়মত নামাজ পড়ুন
@@ -186,3 +163,38 @@ http://localhost/Github/Royal%20Today/
 
 #RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies
 ```
+
+</details>
+
+---
+
+## 🏢 নির্মাতা ও কারিগরি সহায়তা (Developer & Contact)
+
+<div align="center">
+
+### **Royal Technologies**
+*আধুনিক ওয়েব অ্যাপ্লিকেশন, অটোমেশন ইঞ্জিন ও এন্টারপ্রাইজ সফটওয়্যার সমাধান*
+
+| বিবরণ | তথ্য |
+|:---|:---|
+| 🏛️ **প্রতিষ্ঠান** | **Royal Technologies** |
+| 📍 **ঠিকানা** | D - 408, Housing Estate, Kushtia -7000 |
+| 📧 **ইমেইল** | [info@royaltechbd.com](mailto:info@royaltechbd.com) |
+| 🌐 **ওয়েবসাইট** | [https://www.royaltechbd.com](https://www.royaltechbd.com) |
+| 📞 **মোবাইল / হটলাইন** | [`01552333272`](tel:+8801552333272) |
+
+<br />
+
+[![Website](https://img.shields.io/badge/🌐_Visit_Website-www.royaltechbd.com-065f46?style=for-the-badge)](https://www.royaltechbd.com)
+[![Email](https://img.shields.io/badge/📧_Email-info@royaltechbd.com-D4AF37?style=for-the-badge)](mailto:info@royaltechbd.com)
+[![Call](https://img.shields.io/badge/📞_Call-01552333272-0F172A?style=for-the-badge)](tel:+8801552333272)
+
+</div>
+
+---
+
+<div align="center">
+
+📜 **লাইসেন্স:** [MIT License](LICENSE) &nbsp;•&nbsp; © **Royal Technologies** — *D - 408, Housing Estate, Kushtia -7000*
+
+</div>
