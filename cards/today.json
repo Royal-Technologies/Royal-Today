@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261202",
-  "date": "2026-12-02",
+  "cardId": "RT-20261204",
+  "date": "2026-12-04",
   "gregorian": {
-    "day": 2,
+    "day": 4,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 3,
-    "dayName": "বুধবার",
+    "dayOfWeek": 5,
+    "dayName": "শুক্রবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "০২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ বুধবার"
+    "formattedText": "০৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ শুক্রবার"
   },
   "bangla": {
-    "day": 17,
-    "dayBn": "১৭",
+    "day": 19,
+    "dayBn": "১৯",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "১৭ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "১৯ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 21,
-    "dayBn": "২১",
+    "day": 23,
+    "dayBn": "২৩",
     "month": "জমাদিউস সানি",
     "monthIndex": 6,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "২১ জমাদিউস সানি ১৪৪৮ হিজরী"
+    "formattedText": "২৩ জমাদিউস সানি ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 24,
-      "timeFormattedBn": "৬:২৪"
+      "mins": 26,
+      "timeFormattedBn": "৬:২৬"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 11,
       "timeFormattedBn": "৫:১১"
     },
-    "sunriseBn": "৬:২৪",
+    "sunriseBn": "৬:২৬",
     "sunsetBn": "৫:১১",
-    "formattedLine": "সূর্যোদয়-৬:২৪ ও সূর্যাস্ত-৫:১১(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:২৬ ও সূর্যাস্ত-৫:১১(ঢাকা)"
   },
-  "theme": "ottoman-turquoise",
-  "themeName": "অটোমান ফিরোজা (Ottoman Turquoise)",
-  "layout": "scenic-mosque-dusk",
-  "layoutName": "১৬. গোধূলি মসজিদ গম্বুজ (Mosque Dome at Dusk)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ বুধবার\n২১ জমাদিউস সানি ১৪৪৮ হিজরী\n১৭ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৪ ও সূর্যাস্ত-৫:১১(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "amethyst-violet",
+  "themeName": "রাজকীয় বেগুনি (Royal Amethyst)",
+  "layout": "scenic-alabaster-gold",
+  "layoutName": "১৮. শুভ্র আইভরি ও সোনা (Alabaster Minimal Gold)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ শুক্রবার\n২৩ জমাদিউস সানি ১৪৪৮ হিজরী\n১৯ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৬ ও সূর্যাস্ত-৫:১১(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261202.png",
-  "generatedAt": "2026-12-02T14:57:11.133Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261204.png",
+  "generatedAt": "2026-12-03T19:23:25.213Z"
 }
