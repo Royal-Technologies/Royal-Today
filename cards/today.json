@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261205",
-  "date": "2026-12-05",
+  "cardId": "RT-20261206",
+  "date": "2026-12-06",
   "gregorian": {
-    "day": 5,
+    "day": 6,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 6,
-    "dayName": "শনিবার",
+    "dayOfWeek": 0,
+    "dayName": "রবিবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "০৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ শনিবার"
+    "formattedText": "০৬ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ রবিবার"
   },
   "bangla": {
-    "day": 20,
-    "dayBn": "২০",
+    "day": 21,
+    "dayBn": "২১",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "২০ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "২১ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 24,
-    "dayBn": "২৪",
+    "day": 25,
+    "dayBn": "২৫",
     "month": "জমাদিউস সানি",
     "monthIndex": 6,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "২৪ জমাদিউস সানি ১৪৪৮ হিজরী"
+    "formattedText": "২৫ জমাদিউস সানি ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 26,
-      "timeFormattedBn": "৬:২৬"
+      "mins": 27,
+      "timeFormattedBn": "৬:২৭"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 12,
       "timeFormattedBn": "৫:১২"
     },
-    "sunriseBn": "৬:২৬",
+    "sunriseBn": "৬:২৭",
     "sunsetBn": "৫:১২",
-    "formattedLine": "সূর্যোদয়-৬:২৬ ও সূর্যাস্ত-৫:১২(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:২৭ ও সূর্যাস্ত-৫:১২(ঢাকা)"
   },
-  "theme": "andalusian-olive",
-  "themeName": "আন্দালুসীয় অলিভ (Moorish Olive)",
-  "layout": "scenic-crimson-horizon",
-  "layoutName": "১৯. রক্তিম দামেস্ক দিগন্ত (Crimson Dusk Horizon)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ শনিবার\n২৪ জমাদিউস সানি ১৪৪৮ হিজরী\n২০ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৬ ও সূর্যাস্ত-৫:১২(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "classic-ivory",
+  "themeName": "শুভ্র মুক্তা আইভরি (Classic Pearl Ivory)",
+  "layout": "scenic-kiswah-night",
+  "layoutName": "২০. কাবার কালো রেশম (Kiswah Midnight Silk)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ রবিবার\n২৫ জমাদিউস সানি ১৪৪৮ হিজরী\n২১ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০৬ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৭ ও সূর্যাস্ত-৫:১২(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261205.png",
-  "generatedAt": "2026-12-05T00:45:00.932Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261206.png",
+  "generatedAt": "2026-12-05T23:54:18.133Z"
 }
