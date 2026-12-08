@@ -1,34 +1,34 @@
 {
-  "cardId": "RT-20261207",
-  "date": "2026-12-07",
+  "cardId": "RT-20261208",
+  "date": "2026-12-08",
   "gregorian": {
-    "day": 7,
+    "day": 8,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 1,
-    "dayName": "সোমবার",
+    "dayOfWeek": 2,
+    "dayName": "মঙ্গলবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "০৭ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ সোমবার"
+    "formattedText": "০৮ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ মঙ্গলবার"
   },
   "bangla": {
-    "day": 22,
-    "dayBn": "২২",
+    "day": 23,
+    "dayBn": "২৩",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "২২ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "২৩ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 26,
-    "dayBn": "২৬",
+    "day": 27,
+    "dayBn": "২৭",
     "month": "জমাদিউস সানি",
     "monthIndex": 6,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "২৬ জমাদিউস সানি ১৪৪৮ হিজরী"
+    "formattedText": "২৭ জমাদিউস সানি ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
@@ -48,12 +48,12 @@
     "sunsetBn": "৫:১২",
     "formattedLine": "সূর্যোদয়-৬:২৮ ও সূর্যাস্ত-৫:১২(ঢাকা)"
   },
-  "theme": "royal-emerald",
-  "themeName": "পান্না সবুজ (Royal Emerald)",
-  "layout": "mihrab-arch",
-  "layoutName": "১. মেহরাব আর্চ (Mihrab Sanctuary Arch)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ সোমবার\n২৬ জমাদিউস সানি ১৪৪৮ হিজরী\n২২ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০৭ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৮ ও সূর্যাস্ত-৫:১২(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "midnight-navy",
+  "themeName": "গভীর নীলকান্ত (Midnight Navy)",
+  "layout": "royal-minimal",
+  "layoutName": "২. রাজকীয় মিনিমালিজম (Royal Modern Luxury)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n২৭ জমাদিউস সানি ১৪৪৮ হিজরী\n২৩ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n০৮ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:২৮ ও সূর্যাস্ত-৫:১২(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261207.png",
-  "generatedAt": "2026-12-06T23:59:20.631Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261208.png",
+  "generatedAt": "2026-12-08T06:00:12.602Z"
 }
