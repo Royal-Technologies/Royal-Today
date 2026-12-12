@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261211",
-  "date": "2026-12-11",
+  "cardId": "RT-20261212",
+  "date": "2026-12-12",
   "gregorian": {
-    "day": 11,
+    "day": 12,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 5,
-    "dayName": "শুক্রবার",
+    "dayOfWeek": 6,
+    "dayName": "শনিবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "১১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ শুক্রবার"
+    "formattedText": "১২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ শনিবার"
   },
   "bangla": {
-    "day": 26,
-    "dayBn": "২৬",
+    "day": 27,
+    "dayBn": "২৭",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "২৬ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "২৭ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 1,
-    "dayBn": "১",
+    "day": 2,
+    "dayBn": "২",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১ রজব ১৪৪৮ হিজরী"
+    "formattedText": "২ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 30,
-      "timeFormattedBn": "৬:৩০"
+      "mins": 31,
+      "timeFormattedBn": "৬:৩১"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 13,
       "timeFormattedBn": "৫:১৩"
     },
-    "sunriseBn": "৬:৩০",
+    "sunriseBn": "৬:৩১",
     "sunsetBn": "৫:১৩",
-    "formattedLine": "সূর্যোদয়-৬:৩০ ও সূর্যাস্ত-৫:১৩(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:৩১ ও সূর্যাস্ত-৫:১৩(ঢাকা)"
   },
-  "theme": "royal-maroon",
-  "themeName": "দামেস্ক মেরুন (Damascus Crimson)",
-  "layout": "iznik-tiles",
-  "layoutName": "৫. অটোমান ইজনিক টাইলস (Ottoman Iznik Border)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ শুক্রবার\n১ রজব ১৪৪৮ হিজরী\n২৬ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n১১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩০ ও সূর্যাস্ত-৫:১৩(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "ottoman-turquoise",
+  "themeName": "অটোমান ফিরোজা (Ottoman Turquoise)",
+  "layout": "architectural-pillars",
+  "layoutName": "৬. রাজকীয় স্তম্ভ ও তোরণ (Royal Twin Pillars)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ শনিবার\n২ রজব ১৪৪৮ হিজরী\n২৭ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n১২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩১ ও সূর্যাস্ত-৫:১৩(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261211.png",
-  "generatedAt": "2026-12-11T08:59:04.378Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261212.png",
+  "generatedAt": "2026-12-12T09:15:03.551Z"
 }
