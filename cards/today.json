@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261214",
-  "date": "2026-12-14",
+  "cardId": "RT-20261215",
+  "date": "2026-12-15",
   "gregorian": {
-    "day": 14,
+    "day": 15,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 1,
-    "dayName": "সোমবার",
+    "dayOfWeek": 2,
+    "dayName": "মঙ্গলবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "১৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ সোমবার"
+    "formattedText": "১৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ মঙ্গলবার"
   },
   "bangla": {
-    "day": 29,
-    "dayBn": "২৯",
+    "day": 30,
+    "dayBn": "৩০",
     "month": "অগ্রহায়ণ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "হেমন্তকাল",
     "seasonLine": "এখন হেমন্তকাল",
-    "formattedText": "২৯ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "৩০ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 4,
-    "dayBn": "৪",
+    "day": 5,
+    "dayBn": "৫",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "৪ রজব ১৪৪৮ হিজরী"
+    "formattedText": "৫ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 32,
-      "timeFormattedBn": "৬:৩২"
+      "mins": 33,
+      "timeFormattedBn": "৬:৩৩"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 14,
       "timeFormattedBn": "৫:১৪"
     },
-    "sunriseBn": "৬:৩২",
+    "sunriseBn": "৬:৩৩",
     "sunsetBn": "৫:১৪",
-    "formattedLine": "সূর্যোদয়-৬:৩২ ও সূর্যাস্ত-৫:১৪(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:৩৩ ও সূর্যাস্ত-৫:১৪(ঢাকা)"
   },
-  "theme": "amethyst-violet",
-  "themeName": "রাজকীয় বেগুনি (Royal Amethyst)",
-  "layout": "alhambra-palace",
-  "layoutName": "৮. আন্দালুসীয় আলহামব্রা (Alhambra Arabesque)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ সোমবার\n৪ রজব ১৪৪৮ হিজরী\n২৯ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n১৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩২ ও সূর্যাস্ত-৫:১৪(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "andalusian-olive",
+  "themeName": "আন্দালুসীয় অলিভ (Moorish Olive)",
+  "layout": "octagram-medallion",
+  "layoutName": "৯. আটকোণা মেডেলিয়ন (Rub el Hizb Seal)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n৫ রজব ১৪৪৮ হিজরী\n৩০ এ অগ্রহায়ণ ১৪৩৩ বঙ্গাব্দ\n১৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৩ ও সূর্যাস্ত-৫:১৪(ঢাকা)\nএখন হেমন্তকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261214.png",
-  "generatedAt": "2026-12-14T07:28:44.938Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261215.png",
+  "generatedAt": "2026-12-15T13:45:46.552Z"
 }
