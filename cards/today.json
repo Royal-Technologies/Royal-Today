@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261221",
-  "date": "2026-12-21",
+  "cardId": "RT-20261222",
+  "date": "2026-12-22",
   "gregorian": {
-    "day": 21,
+    "day": 22,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 1,
-    "dayName": "সোমবার",
+    "dayOfWeek": 2,
+    "dayName": "মঙ্গলবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "২১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ সোমবার"
+    "formattedText": "২২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ মঙ্গলবার"
   },
   "bangla": {
-    "day": 6,
-    "dayBn": "৬",
+    "day": 7,
+    "dayBn": "৭",
     "month": "পৌষ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "শীতকাল",
     "seasonLine": "এখন শীতকাল",
-    "formattedText": "৬ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "৭ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 11,
-    "dayBn": "১১",
+    "day": 12,
+    "dayBn": "১২",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১১ রজব ১৪৪৮ হিজরী"
+    "formattedText": "১২ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 36,
-      "timeFormattedBn": "৬:৩৬"
+      "mins": 37,
+      "timeFormattedBn": "৬:৩৭"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 17,
       "timeFormattedBn": "৫:১৭"
     },
-    "sunriseBn": "৬:৩৬",
+    "sunriseBn": "৬:৩৭",
     "sunsetBn": "৫:১৭",
-    "formattedLine": "সূর্যোদয়-৬:৩৬ ও সূর্যাস্ত-৫:১৭(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:৩৭ ও সূর্যাস্ত-৫:১৭(ঢাকা)"
   },
-  "theme": "royal-maroon",
-  "themeName": "দামেস্ক মেরুন (Damascus Crimson)",
-  "layout": "scenic-golden-clouds",
-  "layoutName": "১৫. সোনালী সূর্যাস্ত মেঘমালা (Golden Sunset Clouds)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ সোমবার\n১১ রজব ১৪৪৮ হিজরী\n৬ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২১ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৬ ও সূর্যাস্ত-৫:১৭(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "ottoman-turquoise",
+  "themeName": "অটোমান ফিরোজা (Ottoman Turquoise)",
+  "layout": "scenic-mosque-dusk",
+  "layoutName": "১৬. গোধূলি মসজিদ গম্বুজ (Mosque Dome at Dusk)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n১২ রজব ১৪৪৮ হিজরী\n৭ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২২ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৭ ও সূর্যাস্ত-৫:১৭(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261221.png",
-  "generatedAt": "2026-12-20T21:14:08.945Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261222.png",
+  "generatedAt": "2026-12-22T00:11:24.117Z"
 }
