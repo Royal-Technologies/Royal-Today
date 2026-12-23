@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261223",
-  "date": "2026-12-23",
+  "cardId": "RT-20261224",
+  "date": "2026-12-24",
   "gregorian": {
-    "day": 23,
+    "day": 24,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 3,
-    "dayName": "বুধবার",
+    "dayOfWeek": 4,
+    "dayName": "বৃহস্পতিবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "২৩ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ বুধবার"
+    "formattedText": "২৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ বৃহস্পতিবার"
   },
   "bangla": {
-    "day": 8,
-    "dayBn": "৮",
+    "day": 9,
+    "dayBn": "৯",
     "month": "পৌষ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "শীতকাল",
     "seasonLine": "এখন শীতকাল",
-    "formattedText": "৮ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "৯ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 13,
-    "dayBn": "১৩",
+    "day": 14,
+    "dayBn": "১৪",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১৩ রজব ১৪৪৮ হিজরী"
+    "formattedText": "১৪ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 37,
-      "timeFormattedBn": "৬:৩৭"
+      "mins": 38,
+      "timeFormattedBn": "৬:৩৮"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 18,
       "timeFormattedBn": "৫:১৮"
     },
-    "sunriseBn": "৬:৩৭",
+    "sunriseBn": "৬:৩৮",
     "sunsetBn": "৫:১৮",
-    "formattedLine": "সূর্যোদয়-৬:৩৭ ও সূর্যাস্ত-৫:১৮(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৮(ঢাকা)"
   },
-  "theme": "desert-amber",
-  "themeName": "মরু জাফরান ও অ্যাম্বার (Hijaz Amber)",
-  "layout": "scenic-medina-sanctuary",
-  "layoutName": "১৭. মদিনার শ্যামলিম প্রাঙ্গণ (Medina Emerald Sanctuary)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ বুধবার\n১৩ রজব ১৪৪৮ হিজরী\n৮ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৩ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৭ ও সূর্যাস্ত-৫:১৮(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "amethyst-violet",
+  "themeName": "রাজকীয় বেগুনি (Royal Amethyst)",
+  "layout": "scenic-alabaster-gold",
+  "layoutName": "১৮. শুভ্র আইভরি ও সোনা (Alabaster Minimal Gold)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ বৃহস্পতিবার\n১৪ রজব ১৪৪৮ হিজরী\n৯ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৮(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261223.png",
-  "generatedAt": "2026-12-22T22:49:45.470Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261224.png",
+  "generatedAt": "2026-12-23T22:41:14.009Z"
 }
