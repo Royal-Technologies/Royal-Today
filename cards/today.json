@@ -1,34 +1,34 @@
 {
-  "cardId": "RT-20261224",
-  "date": "2026-12-24",
+  "cardId": "RT-20261225",
+  "date": "2026-12-25",
   "gregorian": {
-    "day": 24,
+    "day": 25,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 4,
-    "dayName": "বৃহস্পতিবার",
+    "dayOfWeek": 5,
+    "dayName": "শুক্রবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "২৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ বৃহস্পতিবার"
+    "formattedText": "২৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ শুক্রবার"
   },
   "bangla": {
-    "day": 9,
-    "dayBn": "৯",
+    "day": 10,
+    "dayBn": "১০",
     "month": "পৌষ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "শীতকাল",
     "seasonLine": "এখন শীতকাল",
-    "formattedText": "৯ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "১০ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 14,
-    "dayBn": "১৪",
+    "day": 15,
+    "dayBn": "১৫",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১৪ রজব ১৪৪৮ হিজরী"
+    "formattedText": "১৫ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
@@ -41,19 +41,19 @@
     "sunset": {
       "hours24": 17,
       "hours12": 5,
-      "mins": 18,
-      "timeFormattedBn": "৫:১৮"
+      "mins": 19,
+      "timeFormattedBn": "৫:১৯"
     },
     "sunriseBn": "৬:৩৮",
-    "sunsetBn": "৫:১৮",
-    "formattedLine": "সূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৮(ঢাকা)"
+    "sunsetBn": "৫:১৯",
+    "formattedLine": "সূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৯(ঢাকা)"
   },
-  "theme": "amethyst-violet",
-  "themeName": "রাজকীয় বেগুনি (Royal Amethyst)",
-  "layout": "scenic-alabaster-gold",
-  "layoutName": "১৮. শুভ্র আইভরি ও সোনা (Alabaster Minimal Gold)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ বৃহস্পতিবার\n১৪ রজব ১৪৪৮ হিজরী\n৯ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৪ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৮(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "andalusian-olive",
+  "themeName": "আন্দালুসীয় অলিভ (Moorish Olive)",
+  "layout": "scenic-crimson-horizon",
+  "layoutName": "১৯. রক্তিম দামেস্ক দিগন্ত (Crimson Dusk Horizon)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ শুক্রবার\n১৫ রজব ১৪৪৮ হিজরী\n১০ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৫ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৮ ও সূর্যাস্ত-৫:১৯(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261224.png",
-  "generatedAt": "2026-12-23T22:41:14.009Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261225.png",
+  "generatedAt": "2026-12-24T22:35:42.618Z"
 }
