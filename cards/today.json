@@ -1,34 +1,34 @@
 {
-  "cardId": "RT-20261229",
-  "date": "2026-12-29",
+  "cardId": "RT-20261230",
+  "date": "2026-12-30",
   "gregorian": {
-    "day": 29,
+    "day": 30,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 2,
-    "dayName": "মঙ্গলবার",
+    "dayOfWeek": 3,
+    "dayName": "বুধবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "২৯ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ মঙ্গলবার"
+    "formattedText": "৩০ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ বুধবার"
   },
   "bangla": {
-    "day": 14,
-    "dayBn": "১৪",
+    "day": 15,
+    "dayBn": "১৫",
     "month": "পৌষ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "শীতকাল",
     "seasonLine": "এখন শীতকাল",
-    "formattedText": "১৪ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "১৫ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 19,
-    "dayBn": "১৯",
+    "day": 20,
+    "dayBn": "২০",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১৯ রজব ১৪৪৮ হিজরী"
+    "formattedText": "২০ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
@@ -41,19 +41,19 @@
     "sunset": {
       "hours24": 17,
       "hours12": 5,
-      "mins": 21,
-      "timeFormattedBn": "৫:২১"
+      "mins": 22,
+      "timeFormattedBn": "৫:২২"
     },
     "sunriseBn": "৬:৪০",
-    "sunsetBn": "৫:২১",
-    "formattedLine": "সূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২১(ঢাকা)"
+    "sunsetBn": "৫:২২",
+    "formattedLine": "সূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২২(ঢাকা)"
   },
-  "theme": "imperial-black",
-  "themeName": "কাবার গিলাফ ও সোনা (Imperial Onyx)",
-  "layout": "geometric-mandala",
-  "layoutName": "৩. ইসলামিক রজেট ও মান্ডালা (Sacred Rosette)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n১৯ রজব ১৪৪৮ হিজরী\n১৪ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৯ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২১(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "warm-parchment",
+  "themeName": "মদিনা পাণ্ডুলিপি (Illuminated Parchment)",
+  "layout": "illuminated-manuscript",
+  "layoutName": "৪. মদিনা পাণ্ডুলিপি ফ্রেম (Illuminated Manuscript)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ বুধবার\n২০ রজব ১৪৪৮ হিজরী\n১৫ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n৩০ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২২(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261229.png",
-  "generatedAt": "2026-12-29T01:35:58.888Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261230.png",
+  "generatedAt": "2026-12-29T23:14:32.395Z"
 }
