@@ -1,42 +1,42 @@
 {
-  "cardId": "RT-20261228",
-  "date": "2026-12-28",
+  "cardId": "RT-20261229",
+  "date": "2026-12-29",
   "gregorian": {
-    "day": 28,
+    "day": 29,
     "month": 12,
     "year": 2026,
-    "dayOfWeek": 1,
-    "dayName": "সোমবার",
+    "dayOfWeek": 2,
+    "dayName": "মঙ্গলবার",
     "monthName": "ডিসেম্বর",
-    "formattedText": "২৮ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
-    "todayLine": "আজ সোমবার"
+    "formattedText": "২৯ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ",
+    "todayLine": "আজ মঙ্গলবার"
   },
   "bangla": {
-    "day": 13,
-    "dayBn": "১৩",
+    "day": 14,
+    "dayBn": "১৪",
     "month": "পৌষ",
     "year": 1433,
     "yearBn": "১৪৩৩",
     "season": "শীতকাল",
     "seasonLine": "এখন শীতকাল",
-    "formattedText": "১৩ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
+    "formattedText": "১৪ এ পৌষ ১৪৩৩ বঙ্গাব্দ"
   },
   "hijri": {
-    "day": 18,
-    "dayBn": "১৮",
+    "day": 19,
+    "dayBn": "১৯",
     "month": "রজব",
     "monthIndex": 7,
     "year": 1448,
     "yearBn": "১৪৪৮",
-    "formattedText": "১৮ রজব ১৪৪৮ হিজরী"
+    "formattedText": "১৯ রজব ১৪৪৮ হিজরী"
   },
   "sun": {
     "district": "ঢাকা",
     "sunrise": {
       "hours24": 6,
       "hours12": 6,
-      "mins": 39,
-      "timeFormattedBn": "৬:৩৯"
+      "mins": 40,
+      "timeFormattedBn": "৬:৪০"
     },
     "sunset": {
       "hours24": 17,
@@ -44,16 +44,16 @@
       "mins": 21,
       "timeFormattedBn": "৫:২১"
     },
-    "sunriseBn": "৬:৩৯",
+    "sunriseBn": "৬:৪০",
     "sunsetBn": "৫:২১",
-    "formattedLine": "সূর্যোদয়-৬:৩৯ ও সূর্যাস্ত-৫:২১(ঢাকা)"
+    "formattedLine": "সূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২১(ঢাকা)"
   },
-  "theme": "midnight-navy",
-  "themeName": "গভীর নীলকান্ত (Midnight Navy)",
-  "layout": "royal-minimal",
-  "layoutName": "২. রাজকীয় মিনিমালিজম (Royal Modern Luxury)",
-  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ সোমবার\n১৮ রজব ১৪৪৮ হিজরী\n১৩ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৮ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৩৯ ও সূর্যাস্ত-৫:২১(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
+  "theme": "imperial-black",
+  "themeName": "কাবার গিলাফ ও সোনা (Imperial Onyx)",
+  "layout": "geometric-mandala",
+  "layoutName": "৩. ইসলামিক রজেট ও মান্ডালা (Sacred Rosette)",
+  "caption": "আসসালামুআলাইকুম\nশুভ সকাল\n\nআজ মঙ্গলবার\n১৯ রজব ১৪৪৮ হিজরী\n১৪ এ পৌষ ১৪৩৩ বঙ্গাব্দ\n২৯ ডিসেম্বর ২০২৬ খ্রীষ্টাব্দ\nসূর্যোদয়-৬:৪০ ও সূর্যাস্ত-৫:২১(ঢাকা)\nএখন শীতকাল\n\nসময়মত নামাজ পড়ুন\nসর্বদা আল্লাহকে স্মরণ করুন\nআনন্দময় কাটুক আপনার সারাদিন।\n\n#RoyalToday #SubhoSokal #BanglaCalendar #HijriCalendar #SunriseSunset #Dhaka #Bangladesh #RoyalTechnologies",
   "imageUrl": "https://royal-technologies.github.io/Royal-Today/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261228.png",
-  "generatedAt": "2026-12-27T21:57:41.111Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Today/cards/RT-20261229.png",
+  "generatedAt": "2026-12-29T01:35:58.888Z"
 }
